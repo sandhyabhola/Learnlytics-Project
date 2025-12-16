@@ -1,0 +1,139 @@
+.dashboard {
+  display: flex;
+  height: 100vh;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: rgba(10, 25, 47, 0.95);
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  padding: 15px 25px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  font-size: 17px;
+}
+
+.sidebar li svg {
+  margin-right: 15px;
+}
+
+.sidebar li:hover,
+.sidebar li.active {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(5px);
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background: linear-gradient(135deg, #e6f7f9, #f0faff);
+  color: #1c2c4c;
+  overflow-y: auto;
+}
+
+.main-heading {
+  font-size: 2rem;
+  color: #007b83;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.sub-quote {
+  font-style: italic;
+  color: #444;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Fee Section */
+.fee-section {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.fee-title {
+  font-size: 1.6rem;
+  color: #007b83;
+  margin-bottom: 25px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Fee Table */
+.fee-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.fee-table th,
+.fee-table td {
+  border: 1px solid #cce0e3;
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.fee-table th {
+  background-color: #007b83;
+  color: white;
+  font-weight: 600;
+}
+
+.fee-table tr:nth-child(even) {
+  background-color: #f7fbfc;
+}
+
+/* Status Colors */
+.status-paid {
+  color: #1b8a3c;
+  font-weight: bold;
+}
+
+.status-pending {
+  color: #e67e22;
+  font-weight: bold;
+}
+
+.status-not-released {
+  color: #999;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 200px;
+  }
+
+  .fee-table th,
+  .fee-table td {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .fee-title {
+    font-size: 1.3rem;
+  }
+}

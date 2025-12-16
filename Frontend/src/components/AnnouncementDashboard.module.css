@@ -1,0 +1,106 @@
+.announcementWrapper {
+  padding: 30px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3fdfd, #cbf1f5, #a6e3e9);
+  font-family: "Poppins", sans-serif;
+  color: #1a3c40;
+}
+
+.dashboardTitle {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #005f73;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.filterBar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.filterBtn {
+  background: #ffffff;
+  border: 2px solid #008c8c;
+  color: #008c8c;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filterBtn:hover {
+  background: #008c8c;
+  color: white;
+}
+
+.active {
+  background: #008c8c;
+  color: white;
+}
+
+.announcementGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.announcementCard {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.announcementCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.announcementDate {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #007b83;
+  margin-bottom: 6px;
+}
+
+.announcementCard h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #023047;
+}
+
+.announcementCard p {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.announcementActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.downloadBtn,
+.remindBtn {
+  border: none;
+  background: #00afb9;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.downloadBtn:hover,
+.remindBtn:hover {
+  background: #007f87;
+}

@@ -1,0 +1,4 @@
+npm install @fortawesome/react-fontawesome @fortawesome/free-brands-svg-icons @fortawesome/fontawesome-svg-core
+npm install @fortawesome/free-solid-svg-icons
+npm install lucide-react
+npm install react-icons

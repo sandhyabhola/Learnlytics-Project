@@ -1,0 +1,180 @@
+.studentDashboard {
+  display: flex;
+  height: 100vh;
+  background: #f8f9fc;
+  font-family: "Poppins", sans-serif;
+  color: #1c2c4c;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #1e1e2f;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 25px 20px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.profileSection {
+  text-align: center;
+}
+
+.profilePic {
+  background: #fff;
+  color: #1e1e2f;
+  font-size: 40px;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileSection h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.profileSection p {
+  font-size: 13px;
+  color: #ccc;
+}
+
+/* Sidebar Menu */
+.sidebarMenu {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebarMenu button {
+  background: transparent;
+  border: none;
+  color: #ddd;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 8px 1px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.sidebarMenu button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+/* Logout Button */
+.logoutBtn {
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  font-weight: 500;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.logoutBtn:hover {
+  background: #ff1a1a;
+}
+
+/* Profile Container */
+.profileContainer {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  background: linear-gradient(135deg, #e6f7f9, #f0faff);
+}
+
+.profileCard {
+  width: 80%;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 30px 40px;
+}
+
+.profileTitle {
+  text-align: center;
+  color: #007b83;
+  margin-bottom: 25px;
+}
+
+.profileForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formRow {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.formGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.editBtn,
+.saveBtn {
+  background-color: #007b83;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.editBtn:hover,
+.saveBtn:hover {
+  background-color: #009fa7;
+}

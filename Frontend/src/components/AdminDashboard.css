@@ -1,0 +1,940 @@
+/* Dark theme colors */
+:root {
+  --bg_dark: #0f172a;
+  --bg_darker: #0a0f1f;
+  --bg_sidebar: #0f1729;
+  --bg_secondary: #1e293b;
+  --bg_tertiary: #334155;
+  --text_primary: #ffffff;
+  --text_secondary: #cbd5e1;
+  --text_tertiary: #94a3b8;
+  --border_color: #475569;
+  --blue_primary: #2563eb;
+  --blue_hover: #1d4ed8;
+  --purple_primary: #a855f7;
+  --purple_hover: #9333ea;
+  --green_primary: #16a34a;
+  --green_hover: #15803d;
+}
+
+/* Admin Container - Portal View */
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--bg_dark);
+  color: var(--text_primary);
+}
+
+.admin-sidebar {
+  width: 256px;
+  background-color: var(--bg_sidebar);
+  border-right: 1px solid var(--border_color);
+  display: flex;
+  flex-direction: column;
+  /* Make sidebar fixed so it doesn't scroll with content */
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  z-index: 40;
+}
+
+.sidebar-header {
+  padding: 24px;
+  border-bottom: 1px solid var(--border_color);
+}
+
+.sidebar-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #60a5fa;
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nav-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: transparent;
+  color: var(--text_secondary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-button:hover {
+  background-color: var(--bg_tertiary);
+}
+
+.nav-button_active {
+  background-color: var(--blue_primary);
+  color: var(--text_primary);
+}
+
+.sidebar-footer {
+  padding: 16px;
+  border-top: 1px solid var(--border_color);
+}
+
+.logout-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: transparent;
+  color: #f87171;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-button:hover {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #fca5a5;
+}
+
+.admin-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  /* Add left margin to account for fixed sidebar */
+  margin-left: 256px;
+}
+
+/* Make header fixed at top */
+.admin-header {
+  background-color: var(--bg_sidebar);
+  border-bottom: 1px solid var(--border_color);
+  padding: 32px;
+  position: fixed;
+  top: 0;
+  left: 256px;
+  right: 0;
+  z-index: 30;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.admin-welcome {
+  font-size: 36px;
+  font-weight: bold;
+  color: var(--text_primary);
+}
+
+.admin-name {
+  color: #60a5fa;
+}
+
+.header-subtitle {
+  color: var(--text_tertiary);
+  margin-top: 8px;
+}
+
+.class-selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.class-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text_secondary);
+}
+
+.class-dropdown {
+  padding: 8px 12px;
+  background-color: var(--bg_secondary);
+  border: 1px solid var(--border_color);
+  border-radius: 8px;
+  color: var(--text_primary);
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.class-dropdown:hover {
+  border-color: var(--blue_primary);
+}
+
+.class-dropdown:focus {
+  outline: none;
+  border-color: var(--blue_primary);
+  box-shadow: 0 0 0 1px var(--blue_primary);
+}
+
+/* Add top margin and adjust overflow for content below fixed header */
+.admin-content {
+  flex: 1;
+  padding: 32px;
+  overflow-y: auto;
+  margin-top: 200px;
+}
+
+.section-container {
+  width: 100%;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 16px;
+
+  color: var(--text_primary);
+}
+
+.table-wrapper {
+  background-color: var(--bg_sidebar);
+  border: 1px solid var(--border_color);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  font-size: 14px;
+  border-collapse: collapse;
+}
+
+.table-header {
+  background-color: var(--bg_secondary);
+  border-bottom: 1px solid var(--border_color);
+}
+
+.table-cell {
+  padding: 16px 24px;
+  text-align: left;
+  color: var(--text_secondary);
+  font-weight: 500;
+}
+
+.table-center {
+  text-align: center;
+}
+
+.table-row {
+  border-bottom: 1px solid var(--border_color);
+  transition: background-color 0.2s ease;
+}
+
+.table-row:hover {
+  background-color: var(--bg_secondary);
+}
+
+.table-row .table-cell {
+  color: var(--text_secondary);
+}
+
+.view-button {
+  background-color: var(--blue_primary);
+  color: var(--text_primary);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.view-button:hover {
+  background-color: var(--blue_hover);
+}
+
+/* Feedback Section */
+.feedback-container {
+  max-width: 1024px;
+  
+}
+
+.feedback-card {
+  background-color: var(--bg_sidebar);
+  border: 1px solid var(--border_color);
+  border-radius: 8px;
+  padding: 32px;
+}
+
+.feedback-subtitle {
+  color: var(--text_secondary);
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 32px;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text_secondary);
+  margin-bottom: 8px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 16px;
+  background-color: var(--bg_secondary);
+  border: 1px solid var(--border_color);
+  border-radius: 8px;
+  color: var(--text_primary);
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-input::placeholder {
+  color: var(--text_tertiary);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--blue_primary);
+  box-shadow: 0 0 0 1px var(--blue_primary);
+}
+
+.chart-box {
+  background-color: var(--bg_secondary);
+  border: 1px solid var(--border_color);
+  border-radius: 8px;
+  padding: 32px;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart-placeholder {
+  text-align: center;
+}
+
+.chart-title {
+  color: var(--text_tertiary);
+  font-size: 18px;
+}
+
+.chart-subtitle {
+  color: var(--text_tertiary);
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 50;
+}
+
+.modal-content {
+  background-color: var(--bg_sidebar);
+  border-radius: 8px;
+  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 512px;
+  border: 1px solid var(--border_color);
+}
+
+.modal-content.modal-form {
+  max-width: 448px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px;
+  border-bottom: 1px solid var(--border_color);
+}
+
+.modal-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text_primary);
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  color: var(--text_tertiary);
+  cursor: pointer;
+  transition: color 0.2s ease;
+  padding: 0;
+}
+
+.modal-close:hover {
+  color: var(--text_primary);
+}
+
+.modal-body {
+  padding: 32px;
+}
+
+.modal-info {
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.info-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-label {
+  font-size: 14px;
+  color: var(--text_tertiary);
+  margin-bottom: 8px;
+}
+
+.info-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text_primary);
+}
+
+.info-highlight {
+  color: #60a5fa;
+}
+
+.modal-table {
+  margin-bottom: 16px;
+}
+
+.date-range {
+  margin-bottom: 16px;
+}
+
+.date-text {
+  color: var(--text_secondary);
+  font-weight: 600;
+}
+
+.attendance-summary {
+  background-color: var(--bg_secondary);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.summary-text {
+  color: var(--text_secondary);
+  font-weight: 600;
+}
+
+.summary-highlight {
+  color: #60a5fa;
+}
+
+.success-message {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.success-icon {
+  background-color: #22c55e;
+  border-radius: 50%;
+  padding: 12px;
+  margin-bottom: 16px;
+  color: var(--text_primary);
+}
+
+.success-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #4ade80;
+  margin-bottom: 8px;
+}
+
+.success-text {
+  color: var(--text_secondary);
+  font-size: 14px;
+}
+
+.modal-form-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-submit-button {
+  width: 100%;
+  background-color: var(--blue_primary);
+  color: var(--text_primary);
+  border: none;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 16px;
+}
+
+.form-submit-button:hover {
+  background-color: var(--blue_hover);
+}
+
+/* Dashboard View (Initial Screen) */
+.dashboard-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: var(--bg_dark);
+  padding: 24px;
+}
+
+.dashboard-button {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--bg_secondary);
+  color: var(--text_primary);
+  font-weight: 600;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border_color);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 40;
+}
+
+.dashboard-button:hover {
+  background-color: var(--bg_tertiary);
+  border-color: var(--text_secondary);
+}
+
+.dashboard-content {
+  width: 100%;
+  max-width: 896px;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.dashboard-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: var(--text_primary);
+}
+
+.dashboard-subtitle {
+  color: var(--text_tertiary);
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.account-button {
+  background-color: var(--blue_primary);
+  color: var(--text_primary);
+  font-weight: 600;
+  padding: 32px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.account-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 20px rgba(0, 0, 0, 0.4);
+}
+
+.account-button.teacher-button {
+  background-color: var(--purple_primary);
+}
+
+.account-button.teacher-button:hover {
+  background-color: var(--purple_hover);
+}
+
+.account-button.tuition-button {
+  background-color: var(--green_primary);
+}
+
+.account-button.tuition-button:hover {
+  background-color: var(--green_hover);
+}
+
+.button-title {
+  font-size: 18px;
+}
+
+.button-description {
+  font-size: 13px;
+  opacity: 0.9;
+  margin-top: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-container {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+    /* On mobile, sidebar is not fixed */
+    position: relative;
+    height: auto;
+    flex-direction: row;
+    border-right: none;
+    border-bottom: 1px solid var(--border_color);
+  }
+
+  .sidebar-header {
+    flex-shrink: 0;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    flex: 1;
+  }
+
+  .nav-button {
+    font-size: 12px;
+  }
+
+  .admin-main {
+    flex-direction: column;
+    /* Remove left margin on mobile since sidebar is not fixed */
+    margin-left: 0;
+  }
+
+  .admin-header {
+    padding: 20px;
+  }
+
+  .admin-welcome {
+    font-size: 24px;
+  }
+
+  .admin-content {
+    padding: 16px;
+  }
+
+  .button-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-content {
+    max-width: 90vw;
+  }
+}
+
+/* Make all modal text white */
+.modal-content,
+.modal-content * {
+  color: #ffffff !important;
+}
+
+/* Make modal placeholders white */
+.modal-content input::placeholder,
+.modal-content textarea::placeholder {
+  color: #ffffff !important;
+}
+
+.dashboard-header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #9333ea;
+}
+
+/* Add styles for notice filter buttons */
+.notice-filter-buttons {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.notice-filter-btn {
+  padding: 8px 16px;
+  border: 1px solid var(--border_color);
+  border-radius: 6px;
+  background-color: var(--bg_secondary);
+  color: var(--text_secondary);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.notice-filter-btn:hover {
+  background-color: var(--bg_tertiary);
+  border-color: var(--blue_primary);
+  color: var(--text_primary);
+}
+
+.notice-filter-active {
+  background-color: var(--blue_primary);
+  color: var(--text_primary);
+  border-color: var(--blue_primary);
+}
+
+/* Added styles for "Write Notice" and "Upload Notice" action buttons */
+.notice-action-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.notice-write-btn {
+  background-color: var(--blue_primary);
+  color: var(--text_primary);
+}
+
+.notice-write-btn:hover {
+  background-color: var(--blue_hover);
+  transform: translateY(-2px);
+}
+
+.notice-upload-btn {
+  background-color: var(--green_primary);
+  color: var(--text_primary);
+}
+
+.notice-upload-btn:hover {
+  background-color: var(--green_hover);
+  transform: translateY(-2px);
+}
+
+.notice-card {
+  background-color: var(--bg_sidebar);
+  border: 1px solid var(--border_color);
+  border-radius: 8px;
+  padding: 32px;
+  text-align: center;
+}
+
+.notice-subtitle {
+  color: var(--text_secondary);
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+/* Added textarea for writing notices */
+.notice-textarea {
+  width: 100%;
+  padding: 16px;
+  background-color: var(--bg_secondary);
+  border: 1px solid var(--border_color);
+  border-radius: 8px;
+  color: var(--text_primary);
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 120px;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.notice-textarea::placeholder {
+  color: var(--text_tertiary);
+}
+
+.notice-textarea:focus {
+  outline: none;
+  border-color: var(--blue_primary);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+/* Added container for action buttons inside the card */
+.notice-action-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.notice-action-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.notice-write-btn {
+  background-color: var(--blue_primary);
+  color: var(--text_primary);
+}
+
+.notice-write-btn:hover {
+  background-color: var(--blue_hover);
+  transform: translateY(-2px);
+}
+
+.notice-upload-btn {
+  background-color: var(--green_primary);
+  color: var(--text_primary);
+}
+
+.notice-upload-btn:hover {
+  background-color: var(--green_hover);
+  transform: translateY(-2px);
+}
+
+.notice-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  color: var(--text_tertiary);
+}
+
+/* Add two-column layout for displaying notices */
+/* Improved notice columns container with better spacing */
+.notice-columns-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 32px;
+  /* Allow columns to expand naturally */
+  align-items: start;
+}
+
+.notice-column {
+  background-color: var(--bg_sidebar);
+  border: 1px solid var(--border_color);
+  border-radius: 8px;
+  padding: 24px;
+  /* Removed any fixed height constraints */
+  min-height: auto;
+  max-height: none;
+}
+
+.notice-column-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text_primary);
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--border_color);
+  padding-bottom: 12px;
+}
+
+/* Fixed scrolling issue in notice columns by adjusting layout and removing fixed heights */
+.notice-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* Removed max-height to let content flow naturally */
+  overflow-y: auto; /* Keep auto overflow for scrolling if content exceeds */
+}
+
+.notice-item {
+  background-color: var(--bg_secondary);
+  border-left: 4px solid var(--blue_primary);
+  padding: 16px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  /* Added word-wrap to prevent overflow */
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.notice-item-text {
+  color: var(--text_secondary);
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.notice-empty-text {
+  color: var(--text_tertiary);
+  font-size: 14px;
+  text-align: center;
+  padding: 32px 16px;
+}
+
+/* Responsive design for notice columns */
+@media (max-width: 768px) {
+  .notice-columns-container {
+    grid-template-columns: 1fr;
+  }
+
+  .notice-items-list {
+    max-height: 300px; /* Re-introduce max-height for smaller screens if needed, or adjust based on layout needs */
+  }
+}
+
+/* Add styles for subject view modal placeholder */
+.subject-content-placeholder {
+  background-color: var(--bg_secondary);
+  border: 2px dashed var(--border_color);
+  border-radius: 8px;
+  padding: 48px 24px;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.placeholder-text {
+  color: var(--text_tertiary);
+  font-size: 16px;
+  font-weight: 500;
+}

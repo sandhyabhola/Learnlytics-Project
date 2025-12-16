@@ -1,0 +1,110 @@
+.attendanceDashboard {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8e8ff; /* soft lavender */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  gap: 50px;
+  min-height: 100vh;
+}
+
+.studentProfile {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  text-align: center;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  background-color: #d6b8ff;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+}
+
+.studentProfile h2 {
+  font-size: 18px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.studentProfile p {
+  color: #555;
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.attendanceSection {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.calendar {
+  text-align: center;
+}
+
+.calendar h3 {
+  color: #1f1f1f;
+  margin-bottom: 15px;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 40px);
+  gap: 8px;
+  justify-content: center;
+}
+
+.dayTitle {
+  font-weight: 600;
+  color: #333;
+}
+
+.day {
+  background-color: #f3f3f3;
+  border-radius: 10px;
+  padding: 6px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.present {
+  background-color: #bcbcbc; /* grey */
+  color: #fff;
+}
+
+.absent {
+  background-color: #add8e6; /* light sky blue */
+  color: #fff;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+}
+
+.summaryBox {
+  width: 120px;
+  border-radius: 15px;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.presentBox {
+  background-color: #bcbcbc;
+  color: white;
+}
+
+.absentBox {
+  background-color: #add8e6;
+  color: white;
+}

@@ -1,0 +1,11 @@
+.page-wrap { min-height:100vh; display:flex; align-items:center; justify-content:center; background:#07070a; }
+.container { width:1100px; padding:24px; }
+.top-header { display:flex; justify-content:space-between; align-items:center; }
+.home-main { display:flex; gap:18px; justify-content:center; margin-top:60px; }
+.card { background:#071127; padding:18px; border-radius:12px; box-shadow:0 8px 30px rgba(0,0,0,0.6); }
+.form-card { width:480px; display:flex; flex-direction:column; gap:10px; }
+.input { width:100%; padding:10px; border-radius:8px; border:none; background:#0b1824; color:#e6eef8; }
+.muted { color:#90a4bf; }
+.btn { cursor:pointer; padding:10px 18px; border-radius:10px; }
+.btn.primary { background: #2563eb; color:white; border:none; }
+.btn.outline { background:transparent; border:1px solid rgba(255,255,255,0.06); color:white; }

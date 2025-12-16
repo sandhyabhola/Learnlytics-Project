@@ -1,0 +1,85 @@
+.logout-dashboard {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #f0f8ff, #e3f2fd);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.logout-container {
+  background: #ffffff;
+  padding: 50px 60px;
+  border-radius: 16px;
+  box-shadow: 0px 6px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 420px;
+  animation: fadeIn 0.5s ease;
+}
+
+.logout-icon {
+  font-size: 60px;
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+.logout-container h2 {
+  color: #333;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.logout-container p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+.logout-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.logout-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #ff6666;
+}
+
+.cancel-btn {
+  background-color: #e0eaff;
+  color: #007bff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background-color: #cfe0ff;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

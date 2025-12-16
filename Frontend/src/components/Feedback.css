@@ -1,0 +1,77 @@
+.feedback-container {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background: linear-gradient(180deg, hsl(232, 91%, 25%), #ffffff);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  font-family: "Poppins", sans-serif;
+  color: #1e3a8a;
+}
+
+.feedback-title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #000000;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.feedback-label {
+  font-weight: 500;
+  color: #000000;
+}
+
+.feedback-textarea {
+  width: 100%;
+  height: 140px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  resize: vertical;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.feedback-textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.25);
+}
+
+.feedback-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #01060d;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.feedback-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.25);
+}
+
+/* Make text inside input and textarea black */
+.feedback-textarea,
+.feedback-input {
+  color: #000000;
+}
+
+/* Make placeholder text black */
+.feedback-textarea::placeholder,
+.feedback-input::placeholder {
+  color: #000000;
+}
+.form-label {
+  font-weight: 500;
+  color: #000000;
+}

@@ -1,0 +1,95 @@
+.dashboardContainer {
+  padding: 30px;
+  background: linear-gradient(135deg, #e6f7f9, #f0faff);
+  font-family: "Poppins", sans-serif;
+  color: #1c2c4c;
+  min-height: 100vh;
+}
+
+.dashboardTitle {
+  text-align: center;
+  font-size: 1.9rem;
+  color: #007b83;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.dashboardContent {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* Schedule Table */
+.scheduleTable {
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  min-width: 750px;
+}
+
+.scheduleTable th,
+.scheduleTable td {
+  border: 1px solid #d9f2f3;
+  padding: 12px 16px;
+  text-align: center;
+}
+
+.scheduleTable th {
+  background-color: #c6f5f7;
+  color: #005f63;
+  font-weight: 600;
+}
+
+.timeCell {
+  background-color: #e2f9fa;
+  font-weight: 500;
+  color: #007b83;
+}
+
+.lunchCell {
+  background-color: #e8fdfd;
+  color: #007b83;
+  font-weight: 600;
+}
+
+.subjectName {
+  font-weight: 500;
+  color: #004f6a;
+}
+
+.teacherName {
+  font-size: 0.9rem;
+  color: #3b7282;
+}
+
+/* Subject-Teacher Box */
+.subjectBox {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 260px;
+}
+
+.subjectBox h3 {
+  color: #007b83;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.subjectBox ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.subjectBox li {
+  padding: 8px 0;
+  border-bottom: 1px solid #d9f2f3;
+  color: #004f6a;
+}

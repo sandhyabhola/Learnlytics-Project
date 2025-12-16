@@ -1,0 +1,49 @@
+.dashboard {
+  display: flex;
+  height: 100vh;
+  color: white;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: rgba(10, 25, 47, 0.95);
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  padding: 15px 25px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  font-size: 17px;
+}
+
+.sidebar li svg {
+  margin-right: 15px;
+}
+
+.sidebar li:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(5px);
+}
+
+/* Student performance styles below (kept same) */
+.perf-wrap {
+  flex: 1;
+  background: #f8fafc;
+  padding: 24px;
+  color: #0f172a;
+  overflow-y: auto;
+}
+
+/* ...keep rest of your StudentPerformance.css exactly as before */

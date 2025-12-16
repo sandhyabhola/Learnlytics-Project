@@ -1,0 +1,275 @@
+/* AcademicPerformance.css */
+/* Unique styles for the Academic Performance Dashboard */
+/* No interference with StudentDashboard or others */
+
+:root {
+  --academic-primary: rgb(140, 0, 130);
+  --academic-bg: #f9f9fb;
+  --academic-sidebar-bg: #1e1e2f;
+  --academic-text: #333;
+  --academic-muted: #9aa0a6;
+  --academic-card-bg: #fff;
+  --academic-card-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.academic-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: var(--academic-bg);
+  font-family: "Poppins", sans-serif;
+  color: var(--academic-text);
+}
+
+/* ---------- SIDEBAR ---------- */
+.academic-sidebar {
+  width: 260px;
+  background: var(--academic-sidebar-bg);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 25px 18px;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.academic-profile-section {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.academic-profile-pic {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.academic-profile-section h3 {
+  font-size: 1.1rem;
+  margin: 5px 0;
+}
+
+.academic-profile-section p {
+  font-size: 0.9rem;
+  color: var(--academic-muted);
+}
+
+.academic-sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.academic-sidebar-menu button {
+  background: none;
+  border: none;
+  color: #ddd;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.academic-sidebar-menu button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.academic-logout-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #fff;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.academic-logout-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.academic-main-content {
+  flex: 1;
+  padding: 30px 40px;
+  background: var(--academic-bg);
+  overflow-y: auto;
+}
+
+.academic-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.academic-dashboard-header h1 {
+  font-size: 1.8rem;
+  color: var(--academic-primary);
+}
+
+.academic-dashboard-header p {
+  color: var(--academic-muted);
+  margin-top: 4px;
+}
+
+.academic-notif-icon {
+  color: var(--academic-primary);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.academic-notif-icon:hover {
+  transform: scale(1.1);
+}
+
+/* ---------- OVERVIEW CARDS ---------- */
+.academic-overview-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.academic-overview-card {
+  background: var(--academic-card-bg);
+  border-radius: 14px;
+  box-shadow: var(--academic-card-shadow);
+  padding: 18px;
+  transition: 0.3s ease;
+}
+
+.academic-overview-card:hover {
+  transform: translateY(-3px);
+}
+
+.academic-overview-card h3 {
+  color: var(--academic-primary);
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+.academic-overview-card p {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.academic-overview-card small.muted {
+  color: var(--academic-muted);
+}
+
+/* ---------- PERFORMANCE SECTION ---------- */
+.academic-performance-section {
+  background: var(--academic-card-bg);
+  box-shadow: var(--academic-card-shadow);
+  border-radius: 14px;
+  padding: 25px;
+}
+
+.academic-performance-section h2 {
+  color: var(--academic-primary);
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.academic-error-text {
+  color: #d93025;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+/* ---------- PERFORMANCE GRID ---------- */
+.academic-performance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.academic-perf-card {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: var(--academic-card-shadow);
+}
+
+.academic-perf-card h4 {
+  font-size: 1.05rem;
+  color: var(--academic-primary);
+  margin-bottom: 10px;
+}
+
+.academic-perf-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.academic-perf-card li {
+  font-size: 0.95rem;
+  padding: 4px 0;
+  border-bottom: 1px dashed #e0e0e0;
+}
+
+.academic-perf-card li:last-child {
+  border-bottom: none;
+}
+
+/* ---------- SPARKLINE GRAPH ---------- */
+.academic-perf-graph-card {
+  grid-column: span 2;
+}
+
+.academic-sparkline-wrap {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.academic-sparkline {
+  width: 100%;
+  height: 140px;
+}
+
+.academic-chart-legend {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.academic-legend-item {
+  font-size: 0.9rem;
+  color: var(--academic-text);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .academic-sidebar {
+    width: 200px;
+    padding: 18px 12px;
+  }
+
+  .academic-main-content {
+    padding: 20px;
+  }
+
+  .academic-dashboard-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .academic-performance-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .academic-perf-graph-card {
+    grid-column: span 1;
+  }
+}

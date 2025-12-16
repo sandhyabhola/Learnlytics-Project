@@ -1,0 +1,174 @@
+/* Main Layout */
+.parent-settings-vertical {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f6f9ff, #eaf2ff);
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 60px;
+}
+
+/* Header */
+.settings-header-vertical {
+  width: 100%;
+  background: #dce9ff;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.settings-header-vertical h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2a75ff;
+}
+
+/* Logout Button */
+.logout-btn {
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #ff6b6b;
+}
+
+/* Settings List Vertical */
+.settings-list {
+  width: 80%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Settings Card */
+.settings-card-vertical {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 25px 30px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.settings-card-vertical:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.settings-card-vertical h2 {
+  font-size: 20px;
+  color: #2a75ff;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  font-size: 22px;
+}
+
+.icon.blue { color: #2a75ff; }
+.icon.red { color: #ff4d4d; }
+.icon.purple { color: #9b59b6; }
+.icon.yellow { color: #ffb400; }
+
+/* Form Styling */
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settings-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccd9ff;
+  font-size: 15px;
+  outline: none;
+}
+
+.settings-form input:focus {
+  border-color: #2a75ff;
+  box-shadow: 0 0 5px rgba(42, 117, 255, 0.3);
+}
+
+/* Buttons */
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary {
+  background: #2a75ff;
+  color: white;
+}
+
+.primary:hover {
+  background: #558fff;
+}
+
+.danger {
+  background: #ff4d4d;
+  color: white;
+}
+
+.danger:hover {
+  background: #ff6b6b;
+}
+
+.toggle {
+  background: #f0f4ff;
+  color: #2a75ff;
+}
+
+.toggle:hover {
+  background: #dbe6ff;
+}
+
+.success {
+  background: #00b894;
+  color: white;
+}
+
+.muted {
+  background: #ccc;
+  color: #333;
+}
+
+/* Dark Theme */
+.parent-settings-vertical.dark {
+  background: linear-gradient(135deg, #1f1f2e, #2f3650);
+  color: white;
+}
+
+.parent-settings-vertical.dark .settings-card-vertical {
+  background: #2f3650;
+  color: #fff;
+}
+
+.parent-settings-vertical.dark input {
+  background: #444b6e;
+  border: 1px solid #5b6ea0;
+  color: #fff;
+}
